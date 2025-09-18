@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <project version="4">
   <component name="ChangeListManager">
-    <list default="true" id="6da12e9c-03ed-48c9-81a0-1dc8039ac3e3" name="Changes" comment="" />
+    <list default="true" id="6da12e9c-03ed-48c9-81a0-1dc8039ac3e3" name="Changes" comment="Inicio" />
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
@@ -10,6 +10,18 @@
   <component name="Git.Settings">
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
   </component>
+  <component name="GitHubPullRequestSearchHistory"><![CDATA[{
+  "lastFilter": {
+    "state": "OPEN",
+    "assignee": "JMMG03"
+  }
+}]]></component>
+  <component name="GithubPullRequestsUISettings"><![CDATA[{
+  "selectedUrlAndAccountId": {
+    "url": "https://github.com/JMMG03/WIN-Calculadora-Subredes-y-Tipologias.git",
+    "accountId": "0e1639fe-4023-4566-ba52-8d1f7a7e591e"
+  }
+}]]></component>
   <component name="ProjectColorInfo"><![CDATA[{
   "associatedIndex": 4
 }]]></component>
@@ -41,6 +53,27 @@
       <option name="presentableId" value="Default" />
       <updated>1758214031222</updated>
     </task>
+    <task id="LOCAL-00001" summary="Inicio">
+      <option name="closed" value="true" />
+      <created>1758214132950</created>
+      <option name="number" value="00001" />
+      <option name="presentableId" value="LOCAL-00001" />
+      <option name="project" value="LOCAL" />
+      <updated>1758214132950</updated>
+    </task>
+    <task id="LOCAL-00002" summary="Inicio">
+      <option name="closed" value="true" />
+      <created>1758214170476</created>
+      <option name="number" value="00002" />
+      <option name="presentableId" value="LOCAL-00002" />
+      <option name="project" value="LOCAL" />
+      <updated>1758214170476</updated>
+    </task>
+    <option name="localTasksCounter" value="3" />
     <servers />
+  </component>
+  <component name="VcsManagerConfiguration">
+    <MESSAGE value="Inicio" />
+    <option name="LAST_COMMIT_MESSAGE" value="Inicio" />
   </component>
 </project>
