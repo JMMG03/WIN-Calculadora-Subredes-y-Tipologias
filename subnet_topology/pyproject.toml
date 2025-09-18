@@ -1,0 +1,13 @@
+# subnet_topology/pyproject.toml
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
+addopts = "-q"
+
+# Sugerencias mypy (no obligatorio para correr tests)
+[tool.mypy]
+python_version = "3.11"
+strict = true
+warn_unreachable = true
+warn_unused_ignores = true
+ignore_missing_imports = true

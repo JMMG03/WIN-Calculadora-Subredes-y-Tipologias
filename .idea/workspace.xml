@@ -4,7 +4,21 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="6da12e9c-03ed-48c9-81a0-1dc8039ac3e3" name="Changes" comment="Creacion de archivos iniciales" />
+    <list default="true" id="6da12e9c-03ed-48c9-81a0-1dc8039ac3e3" name="Changes" comment="Creacion de archivos iniciales">
+      <change beforePath="$PROJECT_DIR$/.idea/misc.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/misc.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/subnet_topology/README.md" beforeDir="false" afterPath="$PROJECT_DIR$/subnet_topology/README.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/subnet_topology/README.md.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/subnet_topology/app/_init_.py" beforeDir="false" afterPath="$PROJECT_DIR$/subnet_topology/app/_init_.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/subnet_topology/app/topology.py" beforeDir="false" afterPath="$PROJECT_DIR$/subnet_topology/app/topology.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/subnet_topology/app/ui.py" beforeDir="false" afterPath="$PROJECT_DIR$/subnet_topology/app/ui.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/subnet_topology/main.py" beforeDir="false" afterPath="$PROJECT_DIR$/subnet_topology/main.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/subnet_topology/network/_init_.py" beforeDir="false" afterPath="$PROJECT_DIR$/subnet_topology/network/_init_.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/subnet_topology/network/core.py" beforeDir="false" afterPath="$PROJECT_DIR$/subnet_topology/network/core.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/subnet_topology/pyproject.toml" beforeDir="false" afterPath="$PROJECT_DIR$/subnet_topology/pyproject.toml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/subnet_topology/test/test_core.py" beforeDir="false" afterPath="$PROJECT_DIR$/subnet_topology/test/test_core.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/subnet_topology/test/test_ip_validation.py" beforeDir="false" afterPath="$PROJECT_DIR$/subnet_topology/test/test_ip_validation.py" afterDir="false" />
+    </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
@@ -32,6 +46,9 @@
     "accountId": "0e1639fe-4023-4566-ba52-8d1f7a7e591e"
   }
 }]]></component>
+  <component name="ProblemsViewState">
+    <option name="selectedTabId" value="CurrentFile" />
+  </component>
   <component name="ProjectColorInfo"><![CDATA[{
   "associatedIndex": 4
 }]]></component>
@@ -43,6 +60,7 @@
   </component>
   <component name="PropertiesComponent"><![CDATA[{
   "keyToString": {
+    "Python.main.executor": "Run",
     "RunOnceActivity.ShowReadmeOnStart": "true",
     "git-widget-placeholder": "master"
   }
@@ -87,7 +105,15 @@
       <option name="project" value="LOCAL" />
       <updated>1758214880248</updated>
     </task>
-    <option name="localTasksCounter" value="4" />
+    <task id="LOCAL-00004" summary="Creacion de archivos iniciales">
+      <option name="closed" value="true" />
+      <created>1758214917534</created>
+      <option name="number" value="00004" />
+      <option name="presentableId" value="LOCAL-00004" />
+      <option name="project" value="LOCAL" />
+      <updated>1758214917534</updated>
+    </task>
+    <option name="localTasksCounter" value="5" />
     <servers />
   </component>
   <component name="VcsManagerConfiguration">
